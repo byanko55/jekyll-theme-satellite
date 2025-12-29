@@ -4,19 +4,19 @@ logo_img: "/assets/img/favicon.webp"
 profile_img: "/assets/img/profile.webp"
 
 # Social Links
-email: example@gmail.com
-github_username: github
-twitter_username: twitter
-instagram_username: instagram
-linkedin_username: linkedin
-facebook_username: facebook
+email: contact.ebmdaily@gmail.com
+github_username: THEOJCODE
+twitter_username: ebmdaily
+instagram_username: ebmdaily.xyz
+linkedin_username: ebmdaily
+facebook_username: ebmdaily
 
 # External API
 giscus_repo: "byanko55/jekyll-theme-satellite"
 giscus_repoId: "R_kgDOJ6fqWg"
 giscus_category: "Q&A"
 giscus_categoryId: "DIC_kwDOJ6fqWs4Cc7p7"
-goatcounter_code: byanko77
+goatcounter_code: EBM DAILY
 google_analytics:
 
 # If your repo name follows the format "<user-name>.github.io", then leave the below blank.
